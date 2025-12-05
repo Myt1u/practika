@@ -1,0 +1,12 @@
+C:\Users\222909071093-27\Desktop\ShoeApp\bin\Debug\SHOP.exe.config
+C:\Users\222909071093-27\Desktop\ShoeApp\bin\Debug\SHOP.exe
+C:\Users\222909071093-27\Desktop\ShoeApp\bin\Debug\SHOP.pdb
+C:\Users\222909071093-27\Desktop\ShoeApp\obj\Debug\ShoeApp.csproj.AssemblyReference.cache
+C:\Users\222909071093-27\Desktop\ShoeApp\obj\Debug\ShoeApp.LoginForm.resources
+C:\Users\222909071093-27\Desktop\ShoeApp\obj\Debug\ShoeApp.MainForm.resources
+C:\Users\222909071093-27\Desktop\ShoeApp\obj\Debug\SHOP.Properties.Resources.resources
+C:\Users\222909071093-27\Desktop\ShoeApp\obj\Debug\ShoeApp.UserForm.resources
+C:\Users\222909071093-27\Desktop\ShoeApp\obj\Debug\ShoeApp.csproj.GenerateResource.cache
+C:\Users\222909071093-27\Desktop\ShoeApp\obj\Debug\ShoeApp.csproj.CoreCompileInputs.cache
+C:\Users\222909071093-27\Desktop\ShoeApp\obj\Debug\SHOP.exe
+C:\Users\222909071093-27\Desktop\ShoeApp\obj\Debug\SHOP.pdb

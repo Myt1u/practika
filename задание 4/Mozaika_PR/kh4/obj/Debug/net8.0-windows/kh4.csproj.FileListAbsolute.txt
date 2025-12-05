@@ -1,0 +1,310 @@
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\bin\Debug\net8.0-windows\kh4.exe
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\bin\Debug\net8.0-windows\kh4.deps.json
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\bin\Debug\net8.0-windows\kh4.runtimeconfig.json
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\bin\Debug\net8.0-windows\kh4.dll
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\bin\Debug\net8.0-windows\kh4.pdb
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\bin\Debug\net8.0-windows\Microsoft.Identity.Client.NativeInterop.dll
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Core.dll
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.WinForms.dll
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Wpf.dll
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\bin\Debug\net8.0-windows\runtimes\win-arm64\native\msalruntime_arm64.dll
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\bin\Debug\net8.0-windows\runtimes\win-x64\native\msalruntime.dll
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\bin\Debug\net8.0-windows\runtimes\win-x86\native\msalruntime_x86.dll
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\bin\Debug\net8.0-windows\runtimes\win-arm64\native\WebView2Loader.dll
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\bin\Debug\net8.0-windows\runtimes\win-x64\native\WebView2Loader.dll
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\bin\Debug\net8.0-windows\runtimes\win-x86\native\WebView2Loader.dll
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\obj\Debug\net8.0-windows\kh4.csproj.AssemblyReference.cache
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\obj\Debug\net8.0-windows\SuppliersPage.baml
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\obj\Debug\net8.0-windows\App.baml
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\obj\Debug\net8.0-windows\SuppliersPage.g.cs
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\obj\Debug\net8.0-windows\kh4_MarkupCompile.cache
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\obj\Debug\net8.0-windows\kh4_MarkupCompile.lref
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\obj\Debug\net8.0-windows\kh4.g.resources
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\obj\Debug\net8.0-windows\kh4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\obj\Debug\net8.0-windows\kh4.AssemblyInfoInputs.cache
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\obj\Debug\net8.0-windows\kh4.AssemblyInfo.cs
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\obj\Debug\net8.0-windows\kh4.csproj.CoreCompileInputs.cache
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\obj\Debug\net8.0-windows\kh4.csproj.Up2Date
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\obj\Debug\net8.0-windows\kh4.dll
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\obj\Debug\net8.0-windows\refint\kh4.dll
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\obj\Debug\net8.0-windows\kh4.pdb
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\obj\Debug\net8.0-windows\kh4.genruntimeconfig.cache
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\obj\Debug\net8.0-windows\ref\kh4.dll
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\obj\Debug\net8.0-windows\EmployeesPage.baml
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\obj\Debug\net8.0-windows\MaterialsPage.baml
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\obj\Debug\net8.0-windows\PartnersPage.baml
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\obj\Debug\net8.0-windows\ProductionPage.baml
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\obj\Debug\net8.0-windows\ProductsPage.baml
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\obj\Debug\net8.0-windows\EmployeesPage.g.cs
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\obj\Debug\net8.0-windows\MaterialsPage.g.cs
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\obj\Debug\net8.0-windows\PartnersPage.g.cs
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\obj\Debug\net8.0-windows\ProductionPage.g.cs
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\obj\Debug\net8.0-windows\ProductsPage.g.cs
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\obj\Debug\net8.0-windows\CalculatorPage.baml
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\obj\Debug\net8.0-windows\HomePage.baml
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\obj\Debug\net8.0-windows\ReportsPage.baml
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\obj\Debug\net8.0-windows\CalculatorPage.g.cs
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\obj\Debug\net8.0-windows\HomePage.g.cs
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\obj\Debug\net8.0-windows\ReportsPage.g.cs
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\bin\Debug\net8.0-windows\BCrypt.Net-Next.dll
+C:\Users\ILYAS\Desktop\практика\kh4\kh4\bin\Debug\net8.0-windows\BouncyCastle.Crypto.dll
+C:\Users\222909071093-27\Desktop\kh4\kh4\bin\Debug\net8.0-windows\kh4.exe
+C:\Users\222909071093-27\Desktop\kh4\kh4\bin\Debug\net8.0-windows\kh4.deps.json
+C:\Users\222909071093-27\Desktop\kh4\kh4\bin\Debug\net8.0-windows\kh4.runtimeconfig.json
+C:\Users\222909071093-27\Desktop\kh4\kh4\bin\Debug\net8.0-windows\kh4.dll
+C:\Users\222909071093-27\Desktop\kh4\kh4\bin\Debug\net8.0-windows\kh4.pdb
+C:\Users\222909071093-27\Desktop\kh4\kh4\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\222909071093-27\Desktop\kh4\kh4\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\222909071093-27\Desktop\kh4\kh4\bin\Debug\net8.0-windows\BCrypt.Net-Next.dll
+C:\Users\222909071093-27\Desktop\kh4\kh4\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\222909071093-27\Desktop\kh4\kh4\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\222909071093-27\Desktop\kh4\kh4\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\222909071093-27\Desktop\kh4\kh4\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\222909071093-27\Desktop\kh4\kh4\bin\Debug\net8.0-windows\Microsoft.Identity.Client.NativeInterop.dll
+C:\Users\222909071093-27\Desktop\kh4\kh4\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\222909071093-27\Desktop\kh4\kh4\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\222909071093-27\Desktop\kh4\kh4\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\222909071093-27\Desktop\kh4\kh4\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\222909071093-27\Desktop\kh4\kh4\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\222909071093-27\Desktop\kh4\kh4\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\222909071093-27\Desktop\kh4\kh4\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\222909071093-27\Desktop\kh4\kh4\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Core.dll
+C:\Users\222909071093-27\Desktop\kh4\kh4\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.WinForms.dll
+C:\Users\222909071093-27\Desktop\kh4\kh4\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Wpf.dll
+C:\Users\222909071093-27\Desktop\kh4\kh4\bin\Debug\net8.0-windows\BouncyCastle.Crypto.dll
+C:\Users\222909071093-27\Desktop\kh4\kh4\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\222909071093-27\Desktop\kh4\kh4\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\222909071093-27\Desktop\kh4\kh4\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+C:\Users\222909071093-27\Desktop\kh4\kh4\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\222909071093-27\Desktop\kh4\kh4\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\222909071093-27\Desktop\kh4\kh4\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\222909071093-27\Desktop\kh4\kh4\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\222909071093-27\Desktop\kh4\kh4\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\222909071093-27\Desktop\kh4\kh4\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\222909071093-27\Desktop\kh4\kh4\bin\Debug\net8.0-windows\runtimes\win-arm64\native\msalruntime_arm64.dll
+C:\Users\222909071093-27\Desktop\kh4\kh4\bin\Debug\net8.0-windows\runtimes\win-x64\native\msalruntime.dll
+C:\Users\222909071093-27\Desktop\kh4\kh4\bin\Debug\net8.0-windows\runtimes\win-x86\native\msalruntime_x86.dll
+C:\Users\222909071093-27\Desktop\kh4\kh4\bin\Debug\net8.0-windows\runtimes\win-arm64\native\WebView2Loader.dll
+C:\Users\222909071093-27\Desktop\kh4\kh4\bin\Debug\net8.0-windows\runtimes\win-x64\native\WebView2Loader.dll
+C:\Users\222909071093-27\Desktop\kh4\kh4\bin\Debug\net8.0-windows\runtimes\win-x86\native\WebView2Loader.dll
+C:\Users\222909071093-27\Desktop\kh4\kh4\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\222909071093-27\Desktop\kh4\kh4\obj\Debug\net8.0-windows\kh4.csproj.AssemblyReference.cache
+C:\Users\222909071093-27\Desktop\kh4\kh4\obj\Debug\net8.0-windows\CalculatorPage.baml
+C:\Users\222909071093-27\Desktop\kh4\kh4\obj\Debug\net8.0-windows\EmployeesPage.baml
+C:\Users\222909071093-27\Desktop\kh4\kh4\obj\Debug\net8.0-windows\HomePage.baml
+C:\Users\222909071093-27\Desktop\kh4\kh4\obj\Debug\net8.0-windows\MaterialsPage.baml
+C:\Users\222909071093-27\Desktop\kh4\kh4\obj\Debug\net8.0-windows\PartnersPage.baml
+C:\Users\222909071093-27\Desktop\kh4\kh4\obj\Debug\net8.0-windows\ProductionPage.baml
+C:\Users\222909071093-27\Desktop\kh4\kh4\obj\Debug\net8.0-windows\ProductsPage.baml
+C:\Users\222909071093-27\Desktop\kh4\kh4\obj\Debug\net8.0-windows\ReportsPage.baml
+C:\Users\222909071093-27\Desktop\kh4\kh4\obj\Debug\net8.0-windows\SuppliersPage.baml
+C:\Users\222909071093-27\Desktop\kh4\kh4\obj\Debug\net8.0-windows\App.baml
+C:\Users\222909071093-27\Desktop\kh4\kh4\obj\Debug\net8.0-windows\CalculatorPage.g.cs
+C:\Users\222909071093-27\Desktop\kh4\kh4\obj\Debug\net8.0-windows\EmployeesPage.g.cs
+C:\Users\222909071093-27\Desktop\kh4\kh4\obj\Debug\net8.0-windows\HomePage.g.cs
+C:\Users\222909071093-27\Desktop\kh4\kh4\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\222909071093-27\Desktop\kh4\kh4\obj\Debug\net8.0-windows\MaterialsPage.g.cs
+C:\Users\222909071093-27\Desktop\kh4\kh4\obj\Debug\net8.0-windows\PartnersPage.g.cs
+C:\Users\222909071093-27\Desktop\kh4\kh4\obj\Debug\net8.0-windows\ProductionPage.g.cs
+C:\Users\222909071093-27\Desktop\kh4\kh4\obj\Debug\net8.0-windows\ProductsPage.g.cs
+C:\Users\222909071093-27\Desktop\kh4\kh4\obj\Debug\net8.0-windows\ReportsPage.g.cs
+C:\Users\222909071093-27\Desktop\kh4\kh4\obj\Debug\net8.0-windows\SuppliersPage.g.cs
+C:\Users\222909071093-27\Desktop\kh4\kh4\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\222909071093-27\Desktop\kh4\kh4\obj\Debug\net8.0-windows\kh4_MarkupCompile.cache
+C:\Users\222909071093-27\Desktop\kh4\kh4\obj\Debug\net8.0-windows\kh4_MarkupCompile.lref
+C:\Users\222909071093-27\Desktop\kh4\kh4\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\222909071093-27\Desktop\kh4\kh4\obj\Debug\net8.0-windows\kh4.g.resources
+C:\Users\222909071093-27\Desktop\kh4\kh4\obj\Debug\net8.0-windows\kh4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\222909071093-27\Desktop\kh4\kh4\obj\Debug\net8.0-windows\kh4.AssemblyInfoInputs.cache
+C:\Users\222909071093-27\Desktop\kh4\kh4\obj\Debug\net8.0-windows\kh4.AssemblyInfo.cs
+C:\Users\222909071093-27\Desktop\kh4\kh4\obj\Debug\net8.0-windows\kh4.csproj.CoreCompileInputs.cache
+C:\Users\222909071093-27\Desktop\kh4\kh4\obj\Debug\net8.0-windows\kh4.csproj.Up2Date
+C:\Users\222909071093-27\Desktop\kh4\kh4\obj\Debug\net8.0-windows\kh4.dll
+C:\Users\222909071093-27\Desktop\kh4\kh4\obj\Debug\net8.0-windows\refint\kh4.dll
+C:\Users\222909071093-27\Desktop\kh4\kh4\obj\Debug\net8.0-windows\kh4.pdb
+C:\Users\222909071093-27\Desktop\kh4\kh4\obj\Debug\net8.0-windows\kh4.genruntimeconfig.cache
+C:\Users\222909071093-27\Desktop\kh4\kh4\obj\Debug\net8.0-windows\ref\kh4.dll
+C:\Users\222909071093-27\Desktop\kh4\kh4\obj\Debug\net8.0-windows\LoginWindow.baml
+C:\Users\222909071093-27\Desktop\kh4\kh4\obj\Debug\net8.0-windows\LoginWindow.g.cs
+H:\kh4\kh4\bin\Debug\net8.0-windows\kh4.exe
+H:\kh4\kh4\bin\Debug\net8.0-windows\kh4.deps.json
+H:\kh4\kh4\bin\Debug\net8.0-windows\kh4.runtimeconfig.json
+H:\kh4\kh4\bin\Debug\net8.0-windows\kh4.dll
+H:\kh4\kh4\bin\Debug\net8.0-windows\kh4.pdb
+H:\kh4\kh4\bin\Debug\net8.0-windows\Azure.Core.dll
+H:\kh4\kh4\bin\Debug\net8.0-windows\Azure.Identity.dll
+H:\kh4\kh4\bin\Debug\net8.0-windows\BCrypt.Net-Next.dll
+H:\kh4\kh4\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+H:\kh4\kh4\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+H:\kh4\kh4\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+H:\kh4\kh4\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+H:\kh4\kh4\bin\Debug\net8.0-windows\Microsoft.Identity.Client.NativeInterop.dll
+H:\kh4\kh4\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+H:\kh4\kh4\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+H:\kh4\kh4\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+H:\kh4\kh4\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+H:\kh4\kh4\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+H:\kh4\kh4\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+H:\kh4\kh4\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+H:\kh4\kh4\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Core.dll
+H:\kh4\kh4\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.WinForms.dll
+H:\kh4\kh4\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Wpf.dll
+H:\kh4\kh4\bin\Debug\net8.0-windows\BouncyCastle.Crypto.dll
+H:\kh4\kh4\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+H:\kh4\kh4\bin\Debug\net8.0-windows\System.Memory.Data.dll
+H:\kh4\kh4\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+H:\kh4\kh4\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+H:\kh4\kh4\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+H:\kh4\kh4\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+H:\kh4\kh4\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+H:\kh4\kh4\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+H:\kh4\kh4\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+H:\kh4\kh4\bin\Debug\net8.0-windows\runtimes\win-arm64\native\msalruntime_arm64.dll
+H:\kh4\kh4\bin\Debug\net8.0-windows\runtimes\win-x64\native\msalruntime.dll
+H:\kh4\kh4\bin\Debug\net8.0-windows\runtimes\win-x86\native\msalruntime_x86.dll
+H:\kh4\kh4\bin\Debug\net8.0-windows\runtimes\win-arm64\native\WebView2Loader.dll
+H:\kh4\kh4\bin\Debug\net8.0-windows\runtimes\win-x64\native\WebView2Loader.dll
+H:\kh4\kh4\bin\Debug\net8.0-windows\runtimes\win-x86\native\WebView2Loader.dll
+H:\kh4\kh4\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+H:\kh4\kh4\obj\Debug\net8.0-windows\kh4.csproj.AssemblyReference.cache
+H:\kh4\kh4\obj\Debug\net8.0-windows\CalculatorPage.baml
+H:\kh4\kh4\obj\Debug\net8.0-windows\EmployeesPage.baml
+H:\kh4\kh4\obj\Debug\net8.0-windows\HomePage.baml
+H:\kh4\kh4\obj\Debug\net8.0-windows\LoginWindow.baml
+H:\kh4\kh4\obj\Debug\net8.0-windows\MaterialsPage.baml
+H:\kh4\kh4\obj\Debug\net8.0-windows\PartnersPage.baml
+H:\kh4\kh4\obj\Debug\net8.0-windows\ProductionPage.baml
+H:\kh4\kh4\obj\Debug\net8.0-windows\ProductsPage.baml
+H:\kh4\kh4\obj\Debug\net8.0-windows\ReportsPage.baml
+H:\kh4\kh4\obj\Debug\net8.0-windows\SuppliersPage.baml
+H:\kh4\kh4\obj\Debug\net8.0-windows\App.baml
+H:\kh4\kh4\obj\Debug\net8.0-windows\CalculatorPage.g.cs
+H:\kh4\kh4\obj\Debug\net8.0-windows\EmployeesPage.g.cs
+H:\kh4\kh4\obj\Debug\net8.0-windows\HomePage.g.cs
+H:\kh4\kh4\obj\Debug\net8.0-windows\LoginWindow.g.cs
+H:\kh4\kh4\obj\Debug\net8.0-windows\MainWindow.g.cs
+H:\kh4\kh4\obj\Debug\net8.0-windows\MaterialsPage.g.cs
+H:\kh4\kh4\obj\Debug\net8.0-windows\PartnersPage.g.cs
+H:\kh4\kh4\obj\Debug\net8.0-windows\ProductionPage.g.cs
+H:\kh4\kh4\obj\Debug\net8.0-windows\ProductsPage.g.cs
+H:\kh4\kh4\obj\Debug\net8.0-windows\ReportsPage.g.cs
+H:\kh4\kh4\obj\Debug\net8.0-windows\SuppliersPage.g.cs
+H:\kh4\kh4\obj\Debug\net8.0-windows\App.g.cs
+H:\kh4\kh4\obj\Debug\net8.0-windows\kh4_MarkupCompile.cache
+H:\kh4\kh4\obj\Debug\net8.0-windows\kh4_MarkupCompile.lref
+H:\kh4\kh4\obj\Debug\net8.0-windows\MainWindow.baml
+H:\kh4\kh4\obj\Debug\net8.0-windows\kh4.g.resources
+H:\kh4\kh4\obj\Debug\net8.0-windows\kh4.GeneratedMSBuildEditorConfig.editorconfig
+H:\kh4\kh4\obj\Debug\net8.0-windows\kh4.AssemblyInfoInputs.cache
+H:\kh4\kh4\obj\Debug\net8.0-windows\kh4.AssemblyInfo.cs
+H:\kh4\kh4\obj\Debug\net8.0-windows\kh4.csproj.CoreCompileInputs.cache
+H:\kh4\kh4\obj\Debug\net8.0-windows\kh4.csproj.Up2Date
+H:\kh4\kh4\obj\Debug\net8.0-windows\kh4.dll
+H:\kh4\kh4\obj\Debug\net8.0-windows\refint\kh4.dll
+H:\kh4\kh4\obj\Debug\net8.0-windows\kh4.pdb
+H:\kh4\kh4\obj\Debug\net8.0-windows\kh4.genruntimeconfig.cache
+H:\kh4\kh4\obj\Debug\net8.0-windows\ref\kh4.dll
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\bin\Debug\net8.0-windows\kh4.exe
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\bin\Debug\net8.0-windows\kh4.deps.json
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\bin\Debug\net8.0-windows\kh4.runtimeconfig.json
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\bin\Debug\net8.0-windows\kh4.dll
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\bin\Debug\net8.0-windows\kh4.pdb
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\bin\Debug\net8.0-windows\Azure.Core.dll
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\bin\Debug\net8.0-windows\Azure.Identity.dll
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\bin\Debug\net8.0-windows\BCrypt.Net-Next.dll
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\bin\Debug\net8.0-windows\Microsoft.Identity.Client.NativeInterop.dll
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Core.dll
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.WinForms.dll
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Wpf.dll
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\bin\Debug\net8.0-windows\BouncyCastle.Crypto.dll
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\bin\Debug\net8.0-windows\System.Memory.Data.dll
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\bin\Debug\net8.0-windows\runtimes\win-arm64\native\msalruntime_arm64.dll
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\bin\Debug\net8.0-windows\runtimes\win-x64\native\msalruntime.dll
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\bin\Debug\net8.0-windows\runtimes\win-x86\native\msalruntime_x86.dll
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\bin\Debug\net8.0-windows\runtimes\win-arm64\native\WebView2Loader.dll
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\bin\Debug\net8.0-windows\runtimes\win-x64\native\WebView2Loader.dll
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\bin\Debug\net8.0-windows\runtimes\win-x86\native\WebView2Loader.dll
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\obj\Debug\net8.0-windows\kh4.csproj.AssemblyReference.cache
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\obj\Debug\net8.0-windows\CalculatorPage.baml
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\obj\Debug\net8.0-windows\EmployeesPage.baml
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\obj\Debug\net8.0-windows\HomePage.baml
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\obj\Debug\net8.0-windows\LoginWindow.baml
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\obj\Debug\net8.0-windows\MaterialsPage.baml
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\obj\Debug\net8.0-windows\PartnersPage.baml
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\obj\Debug\net8.0-windows\ProductionPage.baml
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\obj\Debug\net8.0-windows\ProductsPage.baml
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\obj\Debug\net8.0-windows\ReportsPage.baml
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\obj\Debug\net8.0-windows\SuppliersPage.baml
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\obj\Debug\net8.0-windows\App.baml
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\obj\Debug\net8.0-windows\CalculatorPage.g.cs
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\obj\Debug\net8.0-windows\EmployeesPage.g.cs
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\obj\Debug\net8.0-windows\HomePage.g.cs
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\obj\Debug\net8.0-windows\LoginWindow.g.cs
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\obj\Debug\net8.0-windows\MainWindow.g.cs
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\obj\Debug\net8.0-windows\MaterialsPage.g.cs
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\obj\Debug\net8.0-windows\PartnersPage.g.cs
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\obj\Debug\net8.0-windows\ProductionPage.g.cs
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\obj\Debug\net8.0-windows\ProductsPage.g.cs
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\obj\Debug\net8.0-windows\ReportsPage.g.cs
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\obj\Debug\net8.0-windows\SuppliersPage.g.cs
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\obj\Debug\net8.0-windows\App.g.cs
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\obj\Debug\net8.0-windows\kh4_MarkupCompile.cache
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\obj\Debug\net8.0-windows\kh4_MarkupCompile.lref
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\obj\Debug\net8.0-windows\MainWindow.baml
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\obj\Debug\net8.0-windows\kh4.g.resources
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\obj\Debug\net8.0-windows\kh4.GeneratedMSBuildEditorConfig.editorconfig
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\obj\Debug\net8.0-windows\kh4.AssemblyInfoInputs.cache
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\obj\Debug\net8.0-windows\kh4.AssemblyInfo.cs
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\obj\Debug\net8.0-windows\kh4.csproj.CoreCompileInputs.cache
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\obj\Debug\net8.0-windows\kh4.csproj.Up2Date
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\obj\Debug\net8.0-windows\kh4.dll
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\obj\Debug\net8.0-windows\refint\kh4.dll
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\obj\Debug\net8.0-windows\kh4.pdb
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\obj\Debug\net8.0-windows\kh4.genruntimeconfig.cache
+H:\УП 02.01\задание 4\Mozaika_PR\kh4\obj\Debug\net8.0-windows\ref\kh4.dll

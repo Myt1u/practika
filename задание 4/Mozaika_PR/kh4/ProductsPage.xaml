@@ -1,0 +1,100 @@
+﻿<Page x:Class="MosaicSystem.Pages.ProductsPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+      mc:Ignorable="d" 
+      d:DesignHeight="650" d:DesignWidth="900"
+      FontFamily="Comic Sans MS"
+      Background="{StaticResource PrimaryBackgroundBrush}"
+      Title="Управление продукцией">
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Заголовок -->
+        <TextBlock Text="Каталог продукции" Style="{StaticResource HeaderTextBlockStyle}"/>
+
+        <!-- Панель действий -->
+        <Grid Grid.Row="1" Background="#ABCFCE" Margin="0,0,0,15">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="Auto"/>
+            </Grid.ColumnDefinitions>
+
+            <StackPanel Grid.Column="0" Orientation="Horizontal" HorizontalAlignment="Left">
+                <Button Style="{StaticResource ActionBtnStyle}" 
+                        Background="#ABCFCE" Foreground="#546F94" BorderBrush="#546F94"
+                        Click="AddProductBtn_Click" Margin="0,0,10,0">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock FontFamily="Segoe MDL2 Assets" Text="" Margin="0,0,6,0"/>
+                        <TextBlock Text="Добавить продукт"/>
+                    </StackPanel>
+                </Button>
+                <Button Style="{StaticResource ActionBtnStyle}" 
+                        Background="#ABCFCE" Foreground="#546F94" BorderBrush="#546F94"
+                        Click="EditProductBtn_Click" Margin="0,0,10,0">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock FontFamily="Segoe MDL2 Assets" Text="" Margin="0,0,6,0"/>
+                        <TextBlock Text="Редактировать"/>
+                    </StackPanel>
+                </Button>
+                <Button Style="{StaticResource ActionBtnStyle}" 
+                        Background="#ABCFCE" Foreground="#546F94" BorderBrush="#546F94"
+                        Click="DeleteProductBtn_Click" Margin="0,0,10,0">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock FontFamily="Segoe MDL2 Assets" Text="" Margin="0,0,6,0"/>
+                        <TextBlock Text="Удалить"/>
+                    </StackPanel>
+                </Button>
+                <Button Style="{StaticResource ActionBtnStyle}" 
+                        Background="#ABCFCE" Foreground="#546F94" BorderBrush="#546F94"
+                        Click="CertificatesBtn_Click" Margin="0,0,10,0">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock FontFamily="Segoe MDL2 Assets" Text="" Margin="0,0,6,0"/>
+                        <TextBlock Text="Сертификаты"/>
+                    </StackPanel>
+                </Button>
+                <Button Style="{StaticResource ActionBtnStyle}" 
+                        Background="#ABCFCE" Foreground="#546F94" BorderBrush="#546F94"
+                        Click="PriceHistoryBtn_Click">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock FontFamily="Segoe MDL2 Assets" Text="" Margin="0,0,6,0"/>
+                        <TextBlock Text="История цен"/>
+                    </StackPanel>
+                </Button>
+            </StackPanel>
+
+            <Button Grid.Column="2" Style="{StaticResource ActionBtnStyle}" 
+                    Background="#ABCFCE" Foreground="#546F94" BorderBrush="#546F94"
+                    Click="ProductionOrdersBtn_Click">
+                <StackPanel Orientation="Horizontal">
+                    <TextBlock FontFamily="Segoe MDL2 Assets" Text="" Margin="0,0,6,0"/>
+                    <TextBlock Text="Производственные задания"/>
+                </StackPanel>
+            </Button>
+        </Grid>
+
+        <!-- Таблица с продукцией -->
+        <DataGrid Grid.Row="2" x:Name="ProductsDataGrid" AutoGenerateColumns="False" Margin="0,0,0,15"
+                  SelectionChanged="ProductsDataGrid_SelectionChanged">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="ID" Binding="{Binding ProductID}" Width="Auto"/>
+                <DataGridTextColumn Header="Наименование" Binding="{Binding Name}" Width="2*"/>
+                <DataGridTextColumn Header="Тип" Binding="{Binding ProductType}" Width="Auto"/>
+                <DataGridTextColumn Header="Мин. цена для партн." Binding="{Binding MinPartnerPrice, StringFormat=C}" Width="Auto"/>
+                <DataGridTextColumn Header="Размеры (Д×Ш×В)" Binding="{Binding PackageSize}" Width="Auto"/>
+                <DataGridTextColumn Header="Вес (без/с упаковкой)" Binding="{Binding WeightInfo}" Width="Auto"/>
+                <DataGridTextColumn Header="Коэффициент" Binding="{Binding ProductCoefficient}" Width="Auto"/>
+                <DataGridTextColumn Header="Время изготовления (ч)" Binding="{Binding ProductionTimeHours}" Width="Auto"/>
+                <DataGridTextColumn Header="Себестоимость" Binding="{Binding ProductionCost, StringFormat=C}" Width="Auto"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+    </Grid>
+</Page>

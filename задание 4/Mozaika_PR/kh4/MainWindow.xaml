@@ -1,0 +1,101 @@
+﻿<Window x:Class="MosaicSystem.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:MosaicSystem"
+        mc:Ignorable="d"
+        Title="Система оптимизации деятельности производственной компании «Мозаика»" 
+        Height="720" Width="1280"
+        FontFamily="Comic Sans MS"
+        Background="{StaticResource PrimaryBackgroundBrush}"
+      >
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="80"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Шапка -->
+        <Grid Grid.Row="0" Background="{StaticResource AccentBrush}">
+            <TextBlock Text="МОЗАИКА"
+                       HorizontalAlignment="Center"
+                       VerticalAlignment="Center"
+                       Foreground="White"
+                       FontSize="28"
+                       FontWeight="Bold"
+                       TextAlignment="Center"/>
+        </Grid>
+
+        <!-- Основное содержимое -->
+        <Grid Grid.Row="1" Margin="20">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="250"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- Контент -->
+            <Frame Grid.Column="0" x:Name="MainContentFrame" NavigationUIVisibility="Hidden"/>
+
+            <!-- Навигация -->
+            <Border Grid.Column="1" Background="{StaticResource PrimaryBackgroundBrush}" Margin="15,0,0,0">
+                <ScrollViewer VerticalScrollBarVisibility="Auto">
+                    <StackPanel Margin="10">
+                        <Border Background="{StaticResource AccentBrush}" Padding="8" Margin="0,0,0,15">
+                            <TextBlock Text="ОСНОВНЫЕ РАЗДЕЛЫ"
+                                       Foreground="White"
+                                       FontWeight="Bold"
+                                       FontSize="16"
+                                       HorizontalAlignment="Right"
+                                       TextAlignment="Right"/>
+                        </Border>
+
+                        <Button x:Name="ProductsBtn" Style="{StaticResource NavButtonStyle}" Click="ProductsBtn_Click" Margin="0,0,0,5">
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock FontFamily="Segoe MDL2 Assets" Text="" Margin="0,0,6,0"/>
+                                <TextBlock Text="Продукция"/>
+                            </StackPanel>
+                        </Button>
+                        <Button x:Name="MaterialsBtn" Style="{StaticResource NavButtonStyle}" Click="MaterialsBtn_Click" Margin="0,0,0,5">
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock FontFamily="Segoe MDL2 Assets" Text="" Margin="0,0,6,0"/>
+                                <TextBlock Text="Склад и материалы"/>
+                            </StackPanel>
+                        </Button>
+                        <Button x:Name="ProductionBtn" Style="{StaticResource NavButtonStyle}" Click="ProductionBtn_Click" Margin="0,0,0,5">
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock FontFamily="Segoe MDL2 Assets" Text="" Margin="0,0,6,0"/>
+                                <TextBlock Text="Производство"/>
+                            </StackPanel>
+                        </Button>
+                        <Button x:Name="EmployeesBtn" Style="{StaticResource NavButtonStyle}" Click="EmployeesBtn_Click" Margin="0,0,0,5">
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock FontFamily="Segoe MDL2 Assets" Text="" Margin="0,0,6,0"/>
+                                <TextBlock Text="Сотрудники"/>
+                            </StackPanel>
+                        </Button>
+                        <Button x:Name="PartnersBtn" Style="{StaticResource NavButtonStyle}" Click="PartnersBtn_Click" Margin="0,0,0,5">
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock FontFamily="Segoe MDL2 Assets" Text="" Margin="0,0,6,0"/>
+                                <TextBlock Text="Партнеры"/>
+                            </StackPanel>
+                        </Button>
+                        <Button x:Name="ReportsBtn" Style="{StaticResource NavButtonStyle}" Click="ReportsBtn_Click" Margin="0,0,0,5">
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock FontFamily="Segoe MDL2 Assets" Text="" Margin="0,0,6,0"/>
+                                <TextBlock Text="Отчеты"/>
+                            </StackPanel>
+                        </Button>
+                        <Button x:Name="CalculatorBtn" Style="{StaticResource NavButtonStyle}" Click="CalculatorBtn_Click" Margin="0,0,0,5">
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock FontFamily="Segoe MDL2 Assets" Text="" Margin="0,0,6,0"/>
+                                <TextBlock Text="Калькулятор продукции"/>
+                            </StackPanel>
+                        </Button>
+                    </StackPanel>
+                </ScrollViewer>
+            </Border>
+        </Grid>
+    </Grid>
+</Window>

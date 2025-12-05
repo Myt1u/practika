@@ -1,0 +1,627 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika_pr\\kh4\\productionpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|solutionrelative:kh4\\productionpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika_pr\\kh4\\productionpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|solutionrelative:kh4\\productionpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika_pr\\kh4\\productspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|solutionrelative:kh4\\productspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika_pr\\kh4\\productspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|solutionrelative:kh4\\productspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika_pr\\kh4\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|solutionrelative:kh4\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika_pr\\kh4\\materialspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|solutionrelative:kh4\\materialspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika_pr\\kh4\\materialspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|solutionrelative:kh4\\materialspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika_pr\\kh4\\partnerspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|solutionrelative:kh4\\partnerspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika_pr\\kh4\\partnermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|solutionrelative:kh4\\partnermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika_pr\\kh4\\partner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|solutionrelative:kh4\\partner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika_pr\\kh4\\material.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|solutionrelative:kh4\\material.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika_pr\\kh4\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|solutionrelative:kh4\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika_pr\\kh4\\homepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|solutionrelative:kh4\\homepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika_pr\\kh4\\employeespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|solutionrelative:kh4\\employeespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika_pr\\kh4\\employeespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|solutionrelative:kh4\\employeespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika_pr\\kh4\\supplierspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|solutionrelative:kh4\\supplierspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika_pr\\kh4\\supplierspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|solutionrelative:kh4\\supplierspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika_pr\\kh4\\reportspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|solutionrelative:kh4\\reportspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika_pr\\kh4\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|solutionrelative:kh4\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika_pr\\kh4\\partnerspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|solutionrelative:kh4\\partnerspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika_pr\\kh4\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|solutionrelative:kh4\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika_pr\\kh4\\inventorymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|solutionrelative:kh4\\inventorymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika_pr\\kh4\\supplierviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|solutionrelative:kh4\\supplierviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika_pr\\kh4\\reportspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|solutionrelative:kh4\\reportspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika_pr\\kh4\\productioncalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|solutionrelative:kh4\\productioncalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika_pr\\kh4\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|solutionrelative:kh4\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika_pr\\kh4\\productionorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|solutionrelative:kh4\\productionorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika_pr\\kh4\\notificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|solutionrelative:kh4\\notificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika_pr\\kh4\\calculatorpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|solutionrelative:kh4\\calculatorpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika_pr\\kh4\\calculatorpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|solutionrelative:kh4\\calculatorpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika_pr\\kh4\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|solutionrelative:kh4\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika_pr\\kh4\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|solutionrelative:kh4\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika_pr\\kh4\\homepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|solutionrelative:kh4\\homepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika_pr\\kh4\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|solutionrelative:kh4\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika_pr\\kh4\\employeemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|solutionrelative:kh4\\employeemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\222909071093-27\\AppData\\Local\\Temp\\.vsdbgsrc\\5917cbb70f9b28a245decce13428c9b8b0242b7bced3975c23780bdc4e8c9caa\\XamlReader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika_pr\\kh4\\kh4.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|solutionrelative:kh4\\kh4.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika_pr\\kh4\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{834587D4-72EA-4C2D-9463-77469A0F9E56}|kh4\\kh4.csproj|solutionrelative:kh4\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\Employee.cs",
+              "RelativeDocumentMoniker": "kh4\\Employee.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\Employee.cs",
+              "RelativeToolTip": "kh4\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T00:12:16.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductionPage.xaml",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\ProductionPage.xaml",
+              "RelativeDocumentMoniker": "kh4\\ProductionPage.xaml",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\ProductionPage.xaml",
+              "RelativeToolTip": "kh4\\ProductionPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-02T00:14:47.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Material.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\Material.cs",
+              "RelativeDocumentMoniker": "kh4\\Material.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\Material.cs",
+              "RelativeToolTip": "kh4\\Material.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T00:11:56.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductsPage.xaml",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\ProductsPage.xaml",
+              "RelativeDocumentMoniker": "kh4\\ProductsPage.xaml",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\ProductsPage.xaml",
+              "RelativeToolTip": "kh4\\ProductsPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-02T00:13:44.417Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductsPage.xaml.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\ProductsPage.xaml.cs",
+              "RelativeDocumentMoniker": "kh4\\ProductsPage.xaml.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\ProductsPage.xaml.cs",
+              "RelativeToolTip": "kh4\\ProductsPage.xaml.cs",
+              "ViewState": "AgIAAOkAAAAAAAAAAAAUwAQBAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T00:17:59.947Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MaterialsPage.xaml.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\MaterialsPage.xaml.cs",
+              "RelativeDocumentMoniker": "kh4\\MaterialsPage.xaml.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\MaterialsPage.xaml.cs",
+              "RelativeToolTip": "kh4\\MaterialsPage.xaml.cs",
+              "ViewState": "AgIAAJcBAAAAAAAAAAAUwLYBAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T00:42:08.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "HomePage.xaml.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\HomePage.xaml.cs",
+              "RelativeDocumentMoniker": "kh4\\HomePage.xaml.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\HomePage.xaml.cs",
+              "RelativeToolTip": "kh4\\HomePage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T00:41:21.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Partner.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\Partner.cs",
+              "RelativeDocumentMoniker": "kh4\\Partner.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\Partner.cs",
+              "RelativeToolTip": "kh4\\Partner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T00:12:06.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PartnersPage.xaml",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\PartnersPage.xaml",
+              "RelativeDocumentMoniker": "kh4\\PartnersPage.xaml",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\PartnersPage.xaml",
+              "RelativeToolTip": "kh4\\PartnersPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-02T00:15:28.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductionPage.xaml.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\ProductionPage.xaml.cs",
+              "RelativeDocumentMoniker": "kh4\\ProductionPage.xaml.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\ProductionPage.xaml.cs",
+              "RelativeToolTip": "kh4\\ProductionPage.xaml.cs",
+              "ViewState": "AgIAACkBAAAAAAAAAAAUwEcBAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T00:41:45.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.xaml",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\App.xaml",
+              "RelativeDocumentMoniker": "kh4\\App.xaml",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\App.xaml",
+              "RelativeToolTip": "kh4\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-01T23:21:31.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MaterialsPage.xaml",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\MaterialsPage.xaml",
+              "RelativeDocumentMoniker": "kh4\\MaterialsPage.xaml",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\MaterialsPage.xaml",
+              "RelativeToolTip": "kh4\\MaterialsPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-02T00:14:25Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SuppliersPage.xaml.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\SuppliersPage.xaml.cs",
+              "RelativeDocumentMoniker": "kh4\\SuppliersPage.xaml.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\SuppliersPage.xaml.cs",
+              "RelativeToolTip": "kh4\\SuppliersPage.xaml.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAmwGwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T23:23:50.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PartnerManager.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\PartnerManager.cs",
+              "RelativeDocumentMoniker": "kh4\\PartnerManager.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\PartnerManager.cs",
+              "RelativeToolTip": "kh4\\PartnerManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T00:10:09.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EmployeesPage.xaml.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\EmployeesPage.xaml.cs",
+              "RelativeDocumentMoniker": "kh4\\EmployeesPage.xaml.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\EmployeesPage.xaml.cs",
+              "RelativeToolTip": "kh4\\EmployeesPage.xaml.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAUwGcAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T00:42:32.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EmployeesPage.xaml",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\EmployeesPage.xaml",
+              "RelativeDocumentMoniker": "kh4\\EmployeesPage.xaml",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\EmployeesPage.xaml",
+              "RelativeToolTip": "kh4\\EmployeesPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-02T00:15:08.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "InventoryManager.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\InventoryManager.cs",
+              "RelativeDocumentMoniker": "kh4\\InventoryManager.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\InventoryManager.cs",
+              "RelativeToolTip": "kh4\\InventoryManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T00:09:45.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SuppliersPage.xaml",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\SuppliersPage.xaml",
+              "RelativeDocumentMoniker": "kh4\\SuppliersPage.xaml",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\SuppliersPage.xaml",
+              "RelativeToolTip": "kh4\\SuppliersPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-01T23:23:31.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ReportsPage.xaml",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\ReportsPage.xaml",
+              "RelativeDocumentMoniker": "kh4\\ReportsPage.xaml",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\ReportsPage.xaml",
+              "RelativeToolTip": "kh4\\ReportsPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-02T00:43:27.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Product.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\Product.cs",
+              "RelativeDocumentMoniker": "kh4\\Product.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\Product.cs",
+              "RelativeToolTip": "kh4\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T00:11:47.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "PartnersPage.xaml.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\PartnersPage.xaml.cs",
+              "RelativeDocumentMoniker": "kh4\\PartnersPage.xaml.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\PartnersPage.xaml.cs",
+              "RelativeToolTip": "kh4\\PartnersPage.xaml.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAAwDAAAABqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T00:42:51.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "NotificationService.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\NotificationService.cs",
+              "RelativeDocumentMoniker": "kh4\\NotificationService.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\NotificationService.cs",
+              "RelativeToolTip": "kh4\\NotificationService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwDQAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T00:16:55.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "kh4\\MainWindow.xaml.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\MainWindow.xaml.cs",
+              "RelativeToolTip": "kh4\\MainWindow.xaml.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAAwBQAAACAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T23:05:39.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ReportsPage.xaml.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\ReportsPage.xaml.cs",
+              "RelativeDocumentMoniker": "kh4\\ReportsPage.xaml.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\ReportsPage.xaml.cs",
+              "RelativeToolTip": "kh4\\ReportsPage.xaml.cs",
+              "ViewState": "AgIAAJUAAAAAAAAAAAAAwJcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T00:43:43.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ProductionCalculator.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\ProductionCalculator.cs",
+              "RelativeDocumentMoniker": "kh4\\ProductionCalculator.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\ProductionCalculator.cs",
+              "RelativeToolTip": "kh4\\ProductionCalculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T23:22:22.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ProductionOrder.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\ProductionOrder.cs",
+              "RelativeDocumentMoniker": "kh4\\ProductionOrder.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\ProductionOrder.cs",
+              "RelativeToolTip": "kh4\\ProductionOrder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T00:12:24.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "SupplierViewModel.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\SupplierViewModel.cs",
+              "RelativeDocumentMoniker": "kh4\\SupplierViewModel.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\SupplierViewModel.cs",
+              "RelativeToolTip": "kh4\\SupplierViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T23:28:59.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ReportService.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\ReportService.cs",
+              "RelativeDocumentMoniker": "kh4\\ReportService.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\ReportService.cs",
+              "RelativeToolTip": "kh4\\ReportService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T00:17:07.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CalculatorPage.xaml.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\CalculatorPage.xaml.cs",
+              "RelativeDocumentMoniker": "kh4\\CalculatorPage.xaml.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\CalculatorPage.xaml.cs",
+              "RelativeToolTip": "kh4\\CalculatorPage.xaml.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAowD0AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T00:44:27.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CalculatorPage.xaml",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\CalculatorPage.xaml",
+              "RelativeDocumentMoniker": "kh4\\CalculatorPage.xaml",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\CalculatorPage.xaml",
+              "RelativeToolTip": "kh4\\CalculatorPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-02T00:44:12.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "kh4\\LoginWindow.xaml",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\LoginWindow.xaml",
+              "RelativeToolTip": "kh4\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-04T11:07:51.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "kh4\\MainWindow.xaml",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\MainWindow.xaml",
+              "RelativeToolTip": "kh4\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-01T23:05:41.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "HomePage.xaml",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\HomePage.xaml",
+              "RelativeDocumentMoniker": "kh4\\HomePage.xaml",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\HomePage.xaml",
+              "RelativeToolTip": "kh4\\HomePage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-02T00:40:59.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "DatabaseService.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\DatabaseService.cs",
+              "RelativeDocumentMoniker": "kh4\\DatabaseService.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\DatabaseService.cs",
+              "RelativeToolTip": "kh4\\DatabaseService.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAArwBoAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T00:16:41.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "EmployeeManager.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\EmployeeManager.cs",
+              "RelativeDocumentMoniker": "kh4\\EmployeeManager.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\EmployeeManager.cs",
+              "RelativeToolTip": "kh4\\EmployeeManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T00:10:39.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "XamlReader.cs",
+              "DocumentMoniker": "C:\\Users\\222909071093-27\\AppData\\Local\\Temp\\.vsdbgsrc\\5917cbb70f9b28a245decce13428c9b8b0242b7bced3975c23780bdc4e8c9caa\\XamlReader.cs",
+              "ToolTip": "C:\\Users\\222909071093-27\\AppData\\Local\\Temp\\.vsdbgsrc\\5917cbb70f9b28a245decce13428c9b8b0242b7bced3975c23780bdc4e8c9caa\\XamlReader.cs [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]",
+              "ViewState": "AgIAAOsBAAAAAAAAAAAUwP4BAAACAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T09:50:28.251Z",
+              "EditorCaption": " [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "kh4.csproj",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\kh4.csproj",
+              "RelativeDocumentMoniker": "kh4\\kh4.csproj",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\kh4.csproj",
+              "RelativeToolTip": "kh4\\kh4.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-01T23:26:05.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\App.xaml.cs",
+              "RelativeDocumentMoniker": "kh4\\App.xaml.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika_PR\\kh4\\App.xaml.cs",
+              "RelativeToolTip": "kh4\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T23:26:19.554Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

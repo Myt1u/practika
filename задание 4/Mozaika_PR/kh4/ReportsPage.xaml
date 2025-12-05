@@ -1,0 +1,100 @@
+﻿<Page x:Class="MosaicSystem.Pages.ReportsPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+      mc:Ignorable="d" 
+      d:DesignHeight="650" d:DesignWidth="900"
+      FontFamily="Comic Sans MS"
+      Background="{StaticResource PrimaryBackgroundBrush}"
+      Title="Отчеты">
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Border Background="{StaticResource SecondaryBackgroundBrush}" Padding="10" Margin="0,0,0,20">
+            <TextBlock Text="Центр отчетности"
+                       FontSize="22"
+                       FontWeight="Bold"
+                       Foreground="{StaticResource AccentBrush}"/>
+        </Border>
+
+        <!-- Панель фильтров -->
+        <Border Grid.Row="1" Background="{StaticResource SecondaryBackgroundBrush}" Padding="15" Margin="0,0,0,15">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="2*"/>
+                    <ColumnDefinition Width="1.5*"/>
+                    <ColumnDefinition Width="1.5*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+
+                <StackPanel Margin="0,0,15,0">
+                    <TextBlock Text="Тип отчета" Foreground="{StaticResource AccentBrush}" FontWeight="Bold"/>
+                    <ComboBox x:Name="ReportTypeComboBox" SelectionChanged="ReportTypeComboBox_SelectionChanged"
+                              Height="32"/>
+                </StackPanel>
+
+                <StackPanel Grid.Column="1" Margin="0,0,15,0">
+                    <TextBlock Text="Период с" Foreground="{StaticResource AccentBrush}" FontWeight="Bold"/>
+                    <DatePicker x:Name="StartDatePicker" Height="32"/>
+                </StackPanel>
+
+                <StackPanel Grid.Column="2" Margin="0,0,15,0">
+                    <TextBlock Text="по" Foreground="{StaticResource AccentBrush}" FontWeight="Bold"/>
+                    <DatePicker x:Name="EndDatePicker" Height="32"/>
+                </StackPanel>
+
+                <StackPanel Grid.Column="3" Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Bottom">
+                    <Button Content="Сформировать" Style="{StaticResource ActionBtnStyle}" Click="GenerateReportBtn_Click"/>
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        <!-- Панель статуса -->
+        <Grid Grid.Row="2" Margin="0,0,0,10">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <StackPanel>
+                <TextBlock x:Name="ReportTitleTextBlock"
+                           FontSize="16"
+                           FontWeight="Bold"
+                           Foreground="{StaticResource AccentBrush}"
+                           Text="Выберите отчет"/>
+                <TextBlock x:Name="ReportSummaryTextBlock"
+                           Margin="0,5,0,0"
+                           Foreground="{StaticResource AccentBrush}"
+                           Text="Нет данных"/>
+            </StackPanel>
+
+            <StackPanel Grid.Column="1" Orientation="Horizontal" HorizontalAlignment="Right">
+                <Button Content="Экспорт в CSV" Style="{StaticResource ActionBtnStyle}" 
+                        Background="{StaticResource SecondaryBackgroundBrush}"
+                        Foreground="{StaticResource AccentBrush}"
+                        BorderBrush="{StaticResource AccentBrush}"
+                        Click="ExportToCsvBtn_Click" Margin="0,0,10,0"/>
+                <Button Content="Печать" Style="{StaticResource ActionBtnStyle}" 
+                        Background="{StaticResource SecondaryBackgroundBrush}"
+                        Foreground="{StaticResource AccentBrush}"
+                        BorderBrush="{StaticResource AccentBrush}"
+                        Click="PrintReportBtn_Click"/>
+            </StackPanel>
+        </Grid>
+
+        <!-- Результаты -->
+        <Border Grid.Row="3" BorderBrush="{StaticResource AccentBrush}" BorderThickness="1">
+            <DataGrid x:Name="ReportDataGrid"
+                      AutoGenerateColumns="True"
+                      CanUserAddRows="False"
+                      IsReadOnly="True"/>
+        </Border>
+    </Grid>
+</Page>

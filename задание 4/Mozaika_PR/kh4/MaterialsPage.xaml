@@ -1,0 +1,67 @@
+﻿<Page x:Class="MosaicSystem.Pages.MaterialsPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+      mc:Ignorable="d" 
+      d:DesignHeight="650" d:DesignWidth="900"
+      FontFamily="Comic Sans MS"
+      Background="{StaticResource PrimaryBackgroundBrush}"
+      Title="Управление складом">
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Заголовок -->
+        <TextBlock Text="Управление складом и материалами" Style="{StaticResource HeaderTextBlockStyle}"/>
+
+        <!-- Панель действий -->
+        <Grid Grid.Row="1" Background="#ABCFCE" Margin="0,0,0,15">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="Auto"/>
+            </Grid.ColumnDefinitions>
+
+            <StackPanel Grid.Column="0" Orientation="Horizontal">
+                <Button Content="Поступление материала" Style="{StaticResource ActionBtnStyle}" 
+                        Background="#ABCFCE" Foreground="#546F94" BorderBrush="#546F94"
+                        Click="ReceiptBtn_Click" Margin="0,0,10,0"/>
+                <Button Content="Списание в производство" Style="{StaticResource ActionBtnStyle}" 
+                        Background="#ABCFCE" Foreground="#546F94" BorderBrush="#546F94"
+                        Click="WriteoffBtn_Click" Margin="0,0,10,0"/>
+                <Button Content="Резервирование" Style="{StaticResource ActionBtnStyle}" 
+                        Background="#ABCFCE" Foreground="#546F94" BorderBrush="#546F94"
+                        Click="ReservationBtn_Click" Margin="0,0,10,0"/>
+                <Button Content="Поступление продукции" Style="{StaticResource ActionBtnStyle}" 
+                        Background="#ABCFCE" Foreground="#546F94" BorderBrush="#546F94"
+                        Click="ProductReceiptBtn_Click" Margin="0,0,10,0"/>
+            </StackPanel>
+
+            <Button Grid.Column="2" Content="Отчеты по остаткам" Style="{StaticResource ActionBtnStyle}" 
+                    Background="#ABCFCE" Foreground="#546F94" BorderBrush="#546F94"
+                    Click="ReportsBtn_Click"/>
+        </Grid>
+
+        <!-- Таблица с материалами -->
+        <DataGrid Grid.Row="2" x:Name="MaterialsDataGrid" AutoGenerateColumns="False" Margin="0,0,0,15"
+                  SelectionChanged="MaterialsDataGrid_SelectionChanged">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="ID" Binding="{Binding MaterialID}" Width="Auto"/>
+                <DataGridTextColumn Header="Наименование" Binding="{Binding Name}" Width="2*"/>
+                <DataGridTextColumn Header="Тип" Binding="{Binding MaterialType}" Width="Auto"/>
+                <DataGridTextColumn Header="Ед. измерения" Binding="{Binding UnitOfMeasure}" Width="Auto"/>
+                <DataGridTextColumn Header="Кол-во в упаковке" Binding="{Binding PackageQuantity}" Width="Auto"/>
+                <DataGridTextColumn Header="Стоимость за ед." Binding="{Binding UnitCost, StringFormat=C}" Width="Auto"/>
+                <DataGridTextColumn Header="Текущий остаток" Binding="{Binding CurrentStock}" Width="Auto"/>
+                <DataGridTextColumn Header="Мин. остаток" Binding="{Binding MinStockLevel}" Width="Auto"/>
+                <DataGridTextColumn Header="Потери (%)" Binding="{Binding LossPercent}" Width="Auto"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+    </Grid>
+</Page>

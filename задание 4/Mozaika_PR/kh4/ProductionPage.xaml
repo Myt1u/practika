@@ -1,0 +1,56 @@
+﻿<Page x:Class="MosaicSystem.Pages.ProductionPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+      mc:Ignorable="d" 
+      d:DesignHeight="650" d:DesignWidth="900"
+      FontFamily="Comic Sans MS"
+      Background="{StaticResource PrimaryBackgroundBrush}"
+      Title="Управление производством">
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Заголовок -->
+        <TextBlock Text="Производственные процессы" Style="{StaticResource HeaderTextBlockStyle}"/>
+
+        <!-- Панель действий -->
+        <Grid Grid.Row="1" Background="#ABCFCE" Margin="0,0,0,15">
+            <StackPanel Orientation="Horizontal">
+                <Button Content="Новое задание" Style="{StaticResource ActionBtnStyle}" 
+                        Background="#ABCFCE" Foreground="#546F94" BorderBrush="#546F94"
+                        Click="NewOrderBtn_Click" Margin="0,0,10,0"/>
+                <Button Content="Редактировать" Style="{StaticResource ActionBtnStyle}" 
+                        Background="#ABCFCE" Foreground="#546F94" BorderBrush="#546F94"
+                        Click="EditOrderBtn_Click" Margin="0,0,10,0"/>
+                <Button Content="Запустить в работу" Style="{StaticResource ActionBtnStyle}" 
+                        Background="#ABCFCE" Foreground="#546F94" BorderBrush="#546F94"
+                        Click="StartProductionBtn_Click" Margin="0,0,10,0"/>
+                <Button Content="Отчет о качестве" Style="{StaticResource ActionBtnStyle}" 
+                        Background="#ABCFCE" Foreground="#546F94" BorderBrush="#546F94"
+                        Click="QualityReportBtn_Click"/>
+            </StackPanel>
+        </Grid>
+
+        <!-- Таблица с производственными заказами -->
+        <DataGrid Grid.Row="2" x:Name="ProductionOrdersDataGrid" AutoGenerateColumns="False" Margin="0,0,0,15">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="ID заказа" Binding="{Binding OrderID}" Width="Auto"/>
+                <DataGridTextColumn Header="Продукция" Binding="{Binding ProductName}" Width="2*"/>
+                <DataGridTextColumn Header="Цех" Binding="{Binding WorkshopNumber}" Width="Auto"/>
+                <DataGridTextColumn Header="Статус" Binding="{Binding Status}" Width="Auto"/>
+                <DataGridTextColumn Header="План. начало" Binding="{Binding PlannedStartDate, StringFormat=g}" Width="Auto"/>
+                <DataGridTextColumn Header="План. окончание" Binding="{Binding PlannedEndDate, StringFormat=g}" Width="Auto"/>
+                <DataGridTextColumn Header="Факт. начало" Binding="{Binding ActualStartDate, StringFormat=g}" Width="Auto"/>
+                <DataGridTextColumn Header="Факт. окончание" Binding="{Binding ActualEndDate, StringFormat=g}" Width="Auto"/>
+                <DataGridTextColumn Header="Качество" Binding="{Binding QualityCheckResult}" Width="Auto"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+    </Grid>
+</Page>
